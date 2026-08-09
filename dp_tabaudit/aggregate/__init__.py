@@ -1,0 +1,1 @@
+"""Long-format result aggregation."""

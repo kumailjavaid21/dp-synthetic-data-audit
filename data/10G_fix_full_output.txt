@@ -1,0 +1,158 @@
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+==============================================================================
+Phase 10G-FIX - identity worst-case with X_syn = full member set
+==============================================================================
+NOISE_P99 = +0.0323
+
+  uci_adult              marital-status   done (3s)
+  uci_adult              sex              done (5s)
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  uci_bank_marketing     age              done (8s)
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  uci_bank_marketing     education        done (10s)
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+D:\myproject\venv_opacus_new\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  acs_pums               AGEP             done (13s)
+  acs_pums               DIS              done (16s)
+
+Wrote D:\myproject\outputs_v2\exhibits_8b\10G_identity_positive_control_FIXED.csv (150 rows)
+
+==============================================================================
+REPAIRED IDENTITY WORST-CASE AIA (median across seeds, X_syn = full member set)
+==============================================================================
+  attr                 q=0.01     q=0.05     q=0.10     q=0.25     q=1.00
+  marital-status       +0.771     +0.823     +0.795     +0.736     +0.576
+  sex                  +0.484     +0.485     +0.486     +0.438     +0.309
+  age                  +0.981     +0.974     +0.967     +0.927     +0.677
+  education            +0.815     +0.820     +0.825     +0.832     +0.760
+  AGEP                 +0.930     +0.929     +0.912     +0.889     +0.656
+  DIS                  +0.318     +0.289     +0.299     +0.327     +0.346
+
+==============================================================================
+BEFORE vs AFTER (median AIA across 5 seeds)
+==============================================================================
+attr                 q     OLD_med     NEW_med       delta
+marital-status    0.01      +0.109      +0.771      +0.662
+marital-status    0.05      +0.105      +0.823      +0.717
+marital-status    0.10      +0.119      +0.795      +0.676
+marital-status    0.25      +0.120      +0.736      +0.616
+marital-status    1.00      +0.101      +0.576      +0.475
+sex               0.01      +0.047      +0.484      +0.436
+sex               0.05      +0.067      +0.485      +0.418
+sex               0.10      +0.053      +0.486      +0.433
+sex               0.25      +0.057      +0.438      +0.381
+sex               1.00      +0.042      +0.309      +0.266
+age               0.01      +0.138      +0.981      +0.843
+age               0.05      +0.122      +0.974      +0.852
+age               0.10      +0.125      +0.967      +0.842
+age               0.25      +0.117      +0.927      +0.811
+age               1.00      +0.075      +0.677      +0.602
+education         0.01      +0.153      +0.815      +0.662
+education         0.05      +0.150      +0.820      +0.670
+education         0.10      +0.148      +0.825      +0.676
+education         0.25      +0.123      +0.832      +0.709
+education         1.00      +0.115      +0.760      +0.645
+AGEP              0.01      +0.136      +0.930      +0.793
+AGEP              0.05      +0.083      +0.929      +0.846
+AGEP              0.10      +0.108      +0.912      +0.805
+AGEP              0.25      +0.114      +0.889      +0.775
+AGEP              1.00      +0.092      +0.656      +0.565
+DIS               0.01      +0.077      +0.318      +0.241
+DIS               0.05      +0.061      +0.289      +0.228
+DIS               0.10      +0.043      +0.299      +0.257
+DIS               0.25      +0.052      +0.327      +0.275
+DIS               1.00      +0.060      +0.346      +0.286
+
+Pooled repaired identity AIA median across all (attr, seed, q): +0.766
+Per q:
+  q=0.01  median AIA = +0.794   PASS
+  q=0.05  median AIA = +0.821   PASS
+  q=0.10  median AIA = +0.818   PASS
+  q=0.25  median AIA = +0.796   PASS
+  q=1.00  median AIA = +0.629   PASS
+
+>>> ACCEPTANCE: identity worst-case AIA now large (>= 0.50 pooled median).
+>>> The 10G DP-grid nulls stand as-is. No re-run needed.

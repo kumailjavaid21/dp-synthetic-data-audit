@@ -1,0 +1,13 @@
+dataset,base_generator,sensitive_attr,detection_floor
+acs_pums,dp_aim,AGEP,0.05
+acs_pums,dp_aim,DIS,0.1
+acs_pums,nonprivate_ctgan,AGEP,0.05
+acs_pums,nonprivate_ctgan,DIS,0.1
+uci_adult,dp_aim,marital-status,0.1
+uci_adult,dp_aim,sex,0.1
+uci_adult,nonprivate_ctgan,marital-status,0.05
+uci_adult,nonprivate_ctgan,sex,0.1
+uci_bank_marketing,dp_aim,age,0.05
+uci_bank_marketing,dp_aim,education,0.05
+uci_bank_marketing,nonprivate_ctgan,age,0.05
+uci_bank_marketing,nonprivate_ctgan,education,0.05

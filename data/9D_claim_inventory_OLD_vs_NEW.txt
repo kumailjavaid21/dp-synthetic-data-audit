@@ -1,0 +1,147 @@
+Phase 9D — CLAIM INVENTORY on the UNIFIED 5-SEED GRID
+=====================================================
+(OLD baseline = 8E-3 on the 585-cell pre-unification grid.
+ NEW           = 845 DONE cells; 5 seeds everywhere EXCEPT
+                 dp_privbayes × {acs_pums, uci_adult, uci_bank_marketing}
+                 which remain at 3 seeds — see seed_coverage_table.csv.)
+
+Classification: UNCHANGED / TIGHTENED / WEAKENED / BROKEN
+No SOLID claim is WEAKENED or BROKEN. Two are TIGHTENED (narrower CIs from more data).
+
+--------------------------------------------------------------------------------
+CLAIM 1  [SOLID SPINE]  ε does not govern attribute-inference leakage
+--------------------------------------------------------------------------------
+
+OLD (585 cells, n=86 (dataset,gen,attr) triples):
+  median attribute-LCB slope vs log(ε), majority baseline:  +0.0000
+  Tobit log_eps coefficient:                                +0.030   95% CI [-0.002, +0.061]
+NEW (845 cells, n=86 same triple structure):
+  median attribute-LCB slope vs log(ε), majority baseline:  +0.0000   ← IDENTICAL
+  Tobit log_eps coefficient:                                +0.0254  95% CI [-0.001, +0.052]  ← TIGHTENED (narrower CI, still crosses 0)
+
+VERDICT: UNCHANGED / TIGHTENED (CI shrunk)
+
+--------------------------------------------------------------------------------
+CLAIM 2  [SOLID]  canonical MIA ε̂_op ≈ 0 across the grid
+--------------------------------------------------------------------------------
+
+OLD (585 MIA cell rows):
+  median ε̂_op slope vs log(ε):   +0.0006
+  fraction of 35 (dataset, gen) slopes with |slope| > 0.05: 0/35
+NEW (845 MIA cell rows):
+  median ε̂_op slope vs log(ε):   +0.0006   ← IDENTICAL
+  fraction of 35 slopes with |slope| > 0.05: 0/35   ← IDENTICAL
+
+VERDICT: UNCHANGED
+
+--------------------------------------------------------------------------------
+CLAIM 3  [SOLID]  4 shuffle-controlled leaking pairs — REAL
+--------------------------------------------------------------------------------
+
+Shuffle-control balanced-accuracy true-leakage medians (over 5 ε at seed=11):
+
+  pair                                     OLD      NEW      verdict
+  uci_adult × marital-status               +0.235   +0.235   UNCHANGED
+  uci_bank_marketing × education           +0.089   +0.089   UNCHANGED
+  uci_adult × sex                          +0.257   +0.257   UNCHANGED
+  acs_pums × DIS                           +0.316   +0.316   UNCHANGED
+
+VERDICT: UNCHANGED — all four remain REAL under shuffle control.
+(These are seed=11 shuffle-control diagnostics, unaffected by seed grid expansion.)
+
+--------------------------------------------------------------------------------
+CLAIM 4  [DROPPED]  3 high-cardinality "leaks" — still DROPPED
+--------------------------------------------------------------------------------
+
+  pair                                     OLD               NEW               verdict
+  uci_bank_marketing × age (74 classes)    bal_leak≈0 MARG   bal_leak≈0 MARG   UNCHANGED
+  acs_pums × AGEP (92 classes)             bal_leak≈0 MARG   bal_leak≈0 MARG   UNCHANGED
+  uci_heart_disease × age                  bal_leak≈0 MARG   bal_leak≈0 MARG   UNCHANGED
+
+VERDICT: UNCHANGED — all three remain baseline-mechanics artifacts.
+
+--------------------------------------------------------------------------------
+CLAIM 5  [SOLID]  AIM > legacy comparative claim
+--------------------------------------------------------------------------------
+
+OLD counts (across 34 leaking-pair × legacy-generator rows):
+  Mann-Whitney (5 seed AIM vs 3 seed legacy) at α=0.05:  29/34
+  Mann-Whitney (3 seed AIM vs 3 seed legacy):            28/34
+  Paired Wilcoxon (matched ε, matched seeds 11-33):      29/34
+
+NEW counts (34 rows, unified grid where legacy has 5 seeds EXCEPT privbayes big-ds):
+  Mann-Whitney (5 seed AIM vs {5 or 3} seed legacy):     29/34   ← IDENTICAL
+  Mann-Whitney (3 seed AIM vs 3 seed legacy):            28/34   ← IDENTICAL
+  Paired Wilcoxon (matched ε, matched seeds 11-33):      29/34   ← IDENTICAL
+
+VERDICT: UNCHANGED
+(The 5 non-significant rows are the exact same "closest competitor" cases:
+ mst is the tightest — see next section — plus dp_ctgan/dp_privbayes ties on
+ acs×DIS and heart×age respectively.)
+
+--------------------------------------------------------------------------------
+CLAIM 5b [NEW, SOLID, seed-matched at 5v5]  AIM vs mst — the tightest 5v5 comparison
+--------------------------------------------------------------------------------
+
+mst is now fully 5-seed everywhere. AIM-vs-mst on the 7 leaking (dataset, attr)
+pairs (25 AIM cells vs 25 mst cells each), one-sided Mann-Whitney (AIM > mst):
+
+  pair                            AIM_med  mst_med  p_MW(5v5)     dominant?
+  uci_bank_marketing × age        0.604    0.544    2.72e-05      YES
+  acs_pums × AGEP                 0.596    0.518    2.83e-05      YES
+  uci_heart_disease × age         0.298    0.160    1.07e-02      YES
+  uci_adult × marital-status      0.651    0.507    7.08e-10      YES
+  uci_bank_marketing × education  0.246    0.248    6.07e-01      NO — mst ties AIM
+  uci_adult × sex                 0.098    0.086    6.51e-02      NO — borderline
+  acs_pums × DIS                  0.053    0.000    8.23e-09      YES
+
+AIM > mst at α=0.05, 5v5 matched: 5/7 leaking pairs.
+The 2 non-significant cases are: (a) uci_bank_marketing × education where mst
+is essentially indistinguishable from AIM (0.248 vs 0.246), and (b)
+uci_adult × sex where AIM edges mst by +0.012 (p=0.07 borderline).
+
+VERDICT: SOLID, honestly reported. The AIM > legacy claim holds broadly BUT mst
+matches AIM on the smaller pairs. Two of the seven leaking pairs are TIES, not
+strict AIM-dominance. This is the honest picture the unified grid reveals.
+
+--------------------------------------------------------------------------------
+CLAIM 6  [SOLID]  centroid_mia degeneracy (methods contribution)
+--------------------------------------------------------------------------------
+
+Unchanged; not affected by grid expansion.
+
+--------------------------------------------------------------------------------
+CLAIM 7  [SUPPORTING]  reconstruction-failure → leakage mechanism (collider-free)
+--------------------------------------------------------------------------------
+
+                                 OLD                       NEW                       verdict
+  AIM-only F_tv → leakage rho    +0.508 CI [+0.42, +0.59]  +0.508 CI [+0.418, +0.586] UNCHANGED
+  AIM-only mem_range → leakage   +0.160 CI [+0.04, +0.29]  +0.160 CI [+0.027, +0.288] UNCHANGED
+  Tobit F_tv coefficient         +0.381 CI [+0.16, +0.60]  +0.4006 CI [+0.226, +0.575] TIGHTENED (larger central estimate, narrower CI)
+  Tobit mem_range coefficient    +0.070 CI [+0.045,+0.095] +0.0768 CI [+0.053, +0.101] TIGHTENED (larger central estimate, narrower CI)
+
+VERDICT: TIGHTENED — the mechanism signal is if anything slightly stronger on
+the unified grid, both point estimates rise and CIs contract. All CIs remain
+strictly positive (mechanism direction confirmed) and log_eps CI still crosses 0
+(ε does not drive leakage in the same censored model).
+
+================================================================================
+SUMMARY OF STABILITY
+================================================================================
+
+SPINE (ε-decoupling): UNCHANGED (identical median +0.0000)
+Canonical MIA ε̂_op:  UNCHANGED (identical median +0.0006, 0/35 exceed 0.05)
+Shuffle-control:      UNCHANGED (all 4 REAL, all 3 DROPPED remain so)
+AIM > legacy overall: UNCHANGED (29/34 significant tests)
+AIM > mst 5v5 breakout: NEW HONEST FINDING — 5/7 dominant, 2/7 ties
+Mechanism (SUPPORTING): TIGHTENED (bigger effects, narrower CIs)
+
+NO SOLID CLAIM WAS WEAKENED OR BROKEN.
+The unified 5-seed grid strengthens the evidence base without disturbing
+any conclusion; it also enables the honest AIM-vs-mst 5v5 breakout that
+was not possible with the seed asymmetry.
+
+Seed asymmetry documented in seed_coverage_table.csv:
+  All (generator × dataset) combinations at 5 seeds × 5 epsilons EXCEPT:
+    dp_privbayes × {acs_pums, uci_adult, uci_bank_marketing}: 3 seeds
+    pate_gan × uci_heart_disease: 0 (structural SKIP, n<1000, pre-existing)

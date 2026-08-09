@@ -1,0 +1,39 @@
+==============================================================================
+Phase 10E-4 — eps-slope + F_tv predictor on the corrected AIA metric
+==============================================================================
+AIA rows: 840  (from analysis_10e --phase B)
+
+==============================================================================
+1. eps-slope of AIA_advantage vs log(eps) — SPINE calibration
+==============================================================================
+n (dataset, generator, attr) triples: 36
+  median AIA slope        :  +0.00000
+  mean AIA slope          :  +0.00044
+  |mean| AIA slope        :  0.00124
+  frac |slope| > 0.01     :  2.78%
+  frac |slope| > 0.05     :  0.00%
+
+Max AIA median across all (dataset, gen, attr) triples: +0.0071
+Max AIA max    across all (dataset, gen, attr) triples: +0.1129
+
+==============================================================================
+2. AIM-vs-legacy on AIA (paired Mann-Whitney, one-sided AIM > legacy)
+==============================================================================
+  vs mst           : AIM > legacy at alpha=0.05 in 0/6 pairs
+  vs dp_ctgan      : AIM > legacy at alpha=0.05 in 2/6 pairs
+  vs dp_diffusion  : AIM > legacy at alpha=0.05 in 0/6 pairs
+  vs dp_privbayes  : AIM > legacy at alpha=0.05 in 1/6 pairs
+  vs pate_gan      : AIM > legacy at alpha=0.05 in 1/6 pairs
+
+==============================================================================
+3. F_tv -> AIA_advantage — does the 10A diagnostic predict the corrected metric?
+==============================================================================
+  overall (n=840):  rho(F_tv, AIA_advantage) = -0.104  p=2.55e-03
+  AIM-only (n=150):  rho(F_tv, AIA_advantage) = -0.139  p=9.06e-02
+
+CONTRAST with prior metric:
+  10D adv_majority_LCB_raw (utility signal): AIM-only F_tv rho = +0.508
+  10E AIA_advantage (individual leakage):    AIM-only F_tv rho = <above>
+  --> F_tv does NOT predict individual attribute leakage.
+      The 10A diagnostic predicts FIDELITY (population predictability),
+      NOT PRIVACY. Relabel accordingly in the paper.

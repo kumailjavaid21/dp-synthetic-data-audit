@@ -1,0 +1,15 @@
+Permutation test on dp_privbayes x acs_pums x DIS at q=0.01
+Pooled across 5 eps x 5 seeds (subject to Phase 9C SKIP: only 3 seeds for privbayes-big)
+
+n_mem_sel = 750
+n_non_sel = 750
+bal_mem observed = 0.5165
+bal_non observed = 0.5609
+AIA observed     = -0.0444
+
+Permutation null (n_perm = 1000):
+  median null AIA         = +0.0007
+  95th percentile |AIA|   = 0.1168
+  max |AIA| under null    = 0.1825
+
+Two-sided p-value = 0.4640
