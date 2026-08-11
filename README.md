@@ -91,3 +91,32 @@ pins and random seeds are included in the repository.
 ## License
 
 This project is released under the MIT License.
+
+
+## Artifact-to-paper mapping (Phase 10-11)
+
+Each result CSV shipped with this repo, the paper section/table it supports, and the script
+that produces it. All CSVs contain only aggregate results (no per-record raw data).
+
+| CSV file | Paper section / table | Producing script |
+|---|---|---|
+| `data/10E_dp_grid_aia.csv` | Sec. Results, main null table | `scripts/analysis_10e.py` |
+| `data/10E_calibration_ladder.csv` | Sec. Results, identity + non-private calibration | `scripts/analysis_10e.py` |
+| `data/10E4_eps_slope_on_aia.csv` | Sec. Results, eps-slope table | `scripts/analysis_10e4.py` |
+| `data/10F_detection_floor.csv` | Sec. Instrument sensitivity, spike-ladder curves | `scripts/analysis_10f.py` |
+| `data/10F_detection_floors.csv` | Sec. Instrument sensitivity, per-attribute floor summary | `scripts/analysis_10f.py` |
+| `data/10G_worst_case_aia.csv` | Sec. Worst-case selection stress test | `scripts/analysis_10g.py` |
+| `data/10G_identity_positive_control_FIXED.csv` | Sec. Worst-case, identity positive control | `scripts/analysis_10g_fix.py` |
+| `data/10H_low_coverage_aia_POOLED.csv` | Sec. Low-coverage stress test (seed-pooled) | `scripts/analysis_10h_fix.py` |
+| `data/11A_dp_grid_aia_ci.csv` | Sec. Statistical reporting, per (gen, attr) 95% CIs | `scripts/analysis_11a_ci.py` |
+| `data/11A_calibration_ci.csv` | Sec. Statistical reporting, calibration ladder CIs | `scripts/analysis_11a_ci.py` |
+| `data/11A_detection_floor_ci.csv` | Sec. Statistical reporting, detection-floor CI check | `scripts/analysis_11a_ci.py` |
+| `data/11B_attacker_robustness.csv` | Sec. Attacker robustness (knn1 / knn3 / knn5) | `scripts/analysis_11b_attackers.py` |
+
+Bootstrap CIs use N_BOOT = 10000 percentile bootstrap with fixed seed 20260810. Detection
+threshold NOISE_P99 = +0.0323 is the 99th percentile of |aia_advantage| over the 840-row DP
+grid. Attackers in 11B are numpy brute-force 1-, 3-, and 5-nearest neighbours with
+inverse-distance weighting for k > 1.
+
+This repo intentionally does not include manuscript sources (`.tex`), MATLAB figure code
+(`.m`), or any raw individual records / generator `synth.csv` outputs. See `.gitignore`.

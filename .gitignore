@@ -1,0 +1,21 @@
+# manuscript sources and MATLAB figure code (never in this repo)
+*.tex
+*.m
+
+# raw and intermediate data / generator outputs
+outputs_v2/grid/
+outputs_v2_ladder/grid/
+**/synth.csv
+data/raw/
+*.pkl
+*.pt
+*.ckpt
+
+# environments and caches
+venv_opacus_new/
+venv_opacus_old/
+__pycache__/
+*.pyc
+
+# per-run logs
+*.log
