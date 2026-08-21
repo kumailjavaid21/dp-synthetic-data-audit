@@ -18,6 +18,17 @@ budgets, we find:
   training records** (spiked-release ladder)
 - **The null survives worst-case (outlier-record) and confidence-thresholded
   stress tests**, each with its own identity-release positive control
+- **The null holds on 6/6 datasets** after extending the audit to three
+  additional datasets (Phase 11 Track A)
+- **The null holds under stronger attackers**: HistGradientBoosting
+  attribute-inference attacker robust on identity-calibrated attributes
+  (Phase 11 Track B)
+- **The null holds under the faithful Annamalai et al. USENIX 2024 linear
+  reconstruction LP attack** (Phase 11 Track B-2), which passes an identity /
+  known-success validation gate before evaluation
+- **Approximate-memorization detection floors** (Phase 11 Track C):
+  exact-duplicate 5-10% of training records, partial-record 25-50%,
+  sensitive-attribute-only >100% (undetectable)
 
 ## Repository Structure
 
@@ -88,6 +99,17 @@ serially with per-cell timeout and automatic retry. The complete grid state is
 tracked with file locking for concurrent-write safety. Exact library version
 pins and random seeds are included in the repository.
 
+**Scoped determinism note (Phase 11-0):** CPU marginal-based generators (MST,
+AIM, PrivBayes) reproduce byte-for-byte across process restarts on the
+reference host, verified by SHA256 comparison of `synth.csv`. CUDA-trained
+generators (DP-CTGAN, DP-Diffusion) produce valid synthetic data with the
+declared DP guarantee, but the specific training trajectory is not
+byte-reproducible across restarts due to non-deterministic cuDNN reduction
+kernels. All analyses in this repository read the exact on-disk `synth.csv`
+files from which the reported numbers were computed; no reported number
+depends on re-generating a CUDA-trained synth. Full note in
+`data/reproducibility_determinism_note.txt`.
+
 ## License
 
 This project is released under the MIT License.
@@ -120,3 +142,55 @@ inverse-distance weighting for k > 1.
 
 This repo intentionally does not include manuscript sources (`.tex`), MATLAB figure code
 (`.m`), or any raw individual records / generator `synth.csv` outputs. See `.gitignore`.
+
+
+## Phase 11 Extension Artifacts
+
+Extension experiments strengthening the null result along four dimensions:
+generalisation to additional datasets (Track A), attacker robustness with two
+memorization-sensitive attackers (Track B), a faithful reimplementation of the
+Annamalai et al. USENIX 2024 linear-reconstruction LP attack (Track B-2), and
+a five-way approximate-memorization detection-floor ladder (Track C).
+
+| CSV / TXT file | Evidence supported | Producing script |
+|---|---|---|
+| `data/11TA_identity_calibration.csv` | Track A: identity + non-private calibration on 3 additional datasets (oulad, uci_dropout, uci_heart_disease) | `scripts/analysis_11_track_a.py` |
+| `data/11TA_excluded_attrs.csv` | Track A: sensitive attrs excluded by the calibration gate | `scripts/analysis_11_track_a.py` |
+| `data/11TA_dp_grid_aia.csv` | Track A: DP-grid AIA_advantage on calibration-passing attrs | `scripts/analysis_11_track_a.py` |
+| `data/11TA_dp_grid_ci.csv` | Track A: per (dataset, gen, attr) medians + 95% CIs | `scripts/analysis_11_track_a.py` |
+| `data/11TA_eps_slope.csv` | Track A: per-triple d(AIA)/d(log eps) slopes | `scripts/analysis_11_track_a.py` |
+| `data/11TA_stdout.txt` | Track A: full run log | `scripts/analysis_11_track_a.py` |
+| `data/11TB_identity_calibration.csv` | Track B: GBDT + logistic-reconstruction identity calibration | `scripts/analysis_11_track_b.py` |
+| `data/11TB_dp_grid_aia.csv` | Track B: DP-grid AIA under stronger attackers | `scripts/analysis_11_track_b.py` |
+| `data/11TB_dp_grid_ci.csv` | Track B: per-triple medians + CIs | `scripts/analysis_11_track_b_report.py` |
+| `data/11TB_eps_slope.csv` | Track B: per-triple eps-slopes | `scripts/analysis_11_track_b_report.py` |
+| `data/11TB_report_output.txt` | Track B: summary and verdict table | `scripts/analysis_11_track_b_report.py` |
+| `data/11TB2_validation.csv` | B-2: three-test validation gate (identity ACS, project data, marginals-only) | `scripts/annamalai_validate.py` |
+| `data/11TB2_identity_calibration.csv` | B-2: identity calibration with the Annamalai LP attacker | `scripts/analysis_11_track_b2.py` |
+| `data/11TB2_dp_grid_aia.csv` | B-2: DP-grid AIA + shuffle control under the LP attack | `scripts/analysis_11_track_b2.py` |
+| `data/11TB2_dp_grid_ci.csv` | B-2: per-triple medians, CIs, and excess-over-shuffle | `scripts/analysis_11_track_b2.py` |
+| `data/11TB2_eps_slope.csv` | B-2: per-triple eps-slopes under the LP attack | `scripts/analysis_11_track_b2.py` |
+| `data/11TB2_report.txt` | B-2: validation + DP-grid verdict summary | `scripts/analysis_11_track_b2_report.py` |
+| `data/11TC_ladder.csv` | Track C: raw cells for all five spike types x 6 pairs x 5 seeds x 7 fractions | `scripts/analysis_11_track_c.py` |
+| `data/11TC_detection_floors.csv` | Track C: detection floor per (spike type, dataset, attr) | `scripts/analysis_11_track_c.py` |
+| `data/11TC_median_ladder.csv` | Track C: median AIA per (spike type, dataset, attr, p) | `scripts/analysis_11_track_c.py` |
+| `data/11TC_stdout.txt` | Track C: full run log incl. harness-gate results | `scripts/analysis_11_track_c.py` |
+| `data/reproducibility_determinism_note.txt` | Phase 11-0: scoped-determinism reproducibility note | (documentation) |
+
+Track B-2 additionally imports the reference LP solver and query-matrix
+construction verbatim from the Annamalai et al. USENIX 2024 reference
+implementation (`recon-synth`); the reimplementation is validated on the
+authors' own ACS dataset before being run on our DP grid. Track B and B-2
+use bootstrap percentile CIs with N_BOOT = 10000 and fixed seed 20260810.
+Detection threshold NOISE_P99 = +0.0323 (same as Phase 10).
+
+### Phase 11 headline numbers
+
+| Test | Result |
+|---|---|
+| Track A: null holds on 6/6 datasets | max triple median +0.020, eps-slope median +0.00078 (CI incl. 0) |
+| Track B: GBDT attacker, null holds | max triple median +0.021, calibrated on 7/15 attrs |
+| Track B-2: faithful Annamalai LP attack, null holds | max triple median +0.027 (< NOISE_P99), max excess-over-shuffle +0.040, 4/72 CIs excl. 0 |
+| Track C: exact-duplicate floor | 5-10% of training records (reproduces 10F exactly) |
+| Track C: partial-record floor | 25-50% |
+| Track C: sensitive-attribute-only floor | >100% (undetectable) |

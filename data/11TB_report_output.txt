@@ -1,0 +1,48 @@
+==============================================================================
+Phase 11 Track B - report-only (steps 3-5)
+==============================================================================
+identity rows: 130   DP grid rows: 1048
+NOISE_P99 = +0.0323   CALIB_THR = +0.30
+Attackers: ['gbdt', 'linear']
+
+==============================================================================
+STEP 3 - Per (attacker, dataset, gen, attr) medians + 95% CIs
+==============================================================================
+
+[gbdt]  n_triples=39  n_ci_excl_0=2  n_median>P99=0
+  max (ds, gen, attr) median = +0.0208 at uci_heart_disease/dp_aim/thal
+  (CI [-0.0282, +0.0301])
+  dataset                generator      attr                n     median      CI_lo      CI_hi  flags
+  uci_heart_disease      dp_aim         thal               25    +0.0208    -0.0282    +0.0301       
+  uci_dropout            dp_privbayes   Nacionality        25    +0.0202    -0.0076    +0.0341       
+  uci_dropout            dp_aim         Nacionality        25    +0.0195    -0.0077    +0.0341       
+  uci_dropout            mst            Nacionality        25    +0.0191    -0.0074    +0.0336       
+  uci_heart_disease      dp_privbayes   sex                25    +0.0187    -0.0037    +0.0392       
+  uci_heart_disease      dp_privbayes   cp                 25    +0.0139    -0.0038    +0.0507       
+  uci_heart_disease      dp_aim         cp                 25    +0.0090    -0.0130    +0.0341       
+  uci_dropout            dp_aim         Gender             25    +0.0041    -0.0044    +0.0087       
+  uci_dropout            dp_privbayes   Gender             25    +0.0038    -0.0065    +0.0161       
+  uci_bank_marketing     mst            education          25    +0.0016    -0.0016    +0.0063       
+
+[linear]  n_triples=5  n_ci_excl_0=0  n_median>P99=0
+  max (ds, gen, attr) median = +0.0049 at uci_heart_disease/dp_privbayes/age
+  (CI [-0.0074, +0.0158])
+  dataset                generator      attr                n     median      CI_lo      CI_hi  flags
+  uci_heart_disease      dp_privbayes   age                25    +0.0049    -0.0074    +0.0158       
+  uci_heart_disease      dp_aim         age                25    +0.0000    -0.0008    +0.0000       
+  uci_heart_disease      dp_ctgan       age                25    +0.0000    +0.0000    +0.0000       
+  uci_heart_disease      dp_diffusion   age                25    +0.0000    +0.0000    +0.0000       
+  uci_heart_disease      mst            age                25    +0.0000    -0.0049    +0.0000       
+
+==============================================================================
+STEP 4 - eps-slope per triple + bootstrap CI over triples
+==============================================================================
+  gbdt:  n= 39  median slope=+0.00007  CI=[+0.00000, +0.00116]  includes_zero=True  |slope|>P99: 2/39
+  linear:  n=  5  median slope=-0.00167  CI=[-0.00388, +0.00019]  includes_zero=True  |slope|>P99: 0/5
+
+==============================================================================
+STEP 5 - PER-ATTACKER VERDICT TABLE
+==============================================================================
+  attacker    id_pass   DP_pool_med   max_triple_med   n_ci_excl_0    null_holds
+  gbdt         7/15         +0.0000          +0.0208     2/39               YES
+  linear       1/15         +0.0000          +0.0049     0/5                YES

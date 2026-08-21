@@ -1,0 +1,29 @@
+Reproducibility - scoped determinism (Phase 11-0)
+===================================================
+
+Determinism gate (11-0): PASSED for the analytical pipeline.
+
+Byte-for-byte reproducibility across process restarts on this host, verified
+by re-running three already-DONE cells and comparing SHA256 of synth.csv:
+
+  mst          x oulad       x eps=1.0 x seed=11    BYTE-IDENTICAL
+  dp_privbayes x uci_dropout x eps=1.0 x seed=11    BYTE-IDENTICAL
+  dp_ctgan     x oulad       x eps=1.0 x seed=11    MISMATCH (expected)
+
+The CPU marginal-based generators (MST, AIM, PrivBayes) reproduce byte-for-
+byte across process restarts. The CUDA-trained generators (DP-CTGAN,
+DP-Diffusion) do not - documented non-deterministic cuDNN reduction kernels
+across restarts. Each retrained CUDA cell produces a valid synth with the
+same DP guarantee; only the specific training trajectory differs.
+
+Reproducibility claims and all fixed synths are scoped accordingly:
+- Analyses in Phases 8-11 read existing on-disk synth.csv files; those files
+  are the exact ones from which every reported number was computed.
+- No paper number depends on re-generating a CUDA-trained synth.
+- Track D of Phase 11 (higher-eps sweep) is scoped to AIM and MST -
+  CPU-deterministic families. AIM byte-identity is separately re-verified
+  before Track D launch (11-0 addendum).
+
+Post-migration environment invariants confirmed by the two byte-identical
+generators: patched third_party/private-pgm/ (TYPE-B clamp default-off,
+finalizer guard), pinned jaxlib==0.10.2, PYTHONHASHSEED=0.

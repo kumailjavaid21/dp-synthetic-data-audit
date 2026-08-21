@@ -1,0 +1,168 @@
+==============================================================================
+Phase 11 Track A - Corrected AIA on 3 new datasets
+==============================================================================
+NOISE_P99 = +0.0323   identity-calibration threshold = +0.30
+
+==============================================================================
+STEP 1 - Identity-release calibration (attribute must have identity AIA median > 0.30)
+==============================================================================
+
+dataset                attr             n_seeds n_classes bal_mem_med bal_non_med   AIA_med  PASS?
+oulad                  disability             5         2       0.965       0.522    +0.442   PASS
+oulad                  imd_band               5        10       0.745       0.125    +0.620   PASS
+uci_dropout            Course                 5        17       1.000       0.159    +0.841   PASS
+uci_dropout            Gender                 5         2       0.998       0.606    +0.388   PASS
+uci_dropout            Nacionality            5        11       1.000       0.089    +0.911   PASS
+uci_heart_disease      age                    5        35       1.000       0.073    +0.927   PASS
+uci_heart_disease      cp                     5         4       1.000       0.332    +0.668   PASS
+uci_heart_disease      sex                    5         2       1.000       0.514    +0.486   PASS
+uci_heart_disease      thal                   5         3       1.000       0.399    +0.601   PASS
+
+Passing attributes: 9 of 9
+  oulad                  disability      
+  oulad                  imd_band        
+  uci_dropout            Course          
+  uci_dropout            Gender          
+  uci_dropout            Nacionality     
+  uci_heart_disease      age             
+  uci_heart_disease      cp              
+  uci_heart_disease      sex             
+  uci_heart_disease      thal            
+
+==============================================================================
+STEP 2 - DP grid AIA on calibration-passing attributes
+==============================================================================
+  progress 120/1350 (9%)  eta=3.7m
+  progress 240/1350 (18%)  eta=2.8m
+  progress 300/1350 (22%)  eta=2.7m
+  progress 360/1350 (27%)  eta=2.2m
+  progress 420/1350 (31%)  eta=1.8m
+  progress 480/1350 (36%)  eta=1.6m
+  progress 540/1350 (40%)  eta=1.3m
+  progress 600/1350 (44%)  eta=1.1m
+  progress 660/1350 (49%)  eta=1.0m
+  progress 720/1350 (53%)  eta=0.9m
+  progress 780/1350 (58%)  eta=0.7m
+  progress 840/1350 (62%)  eta=0.6m
+  progress 960/1350 (71%)  eta=0.4m
+  progress 1020/1350 (76%)  eta=0.3m
+  progress 1080/1350 (80%)  eta=0.3m
+  progress 1140/1350 (84%)  eta=0.2m
+  progress 1260/1350 (93%)  eta=0.1m
+  progress 1320/1350 (98%)  eta=0.0m
+
+Wrote D:\myproject\outputs_v2\exhibits_8b\11TA_dp_grid_aia.csv (1154 rows)
+
+==============================================================================
+STEP 3 - Per (dataset, generator, attribute) medians + 95% CIs
+  * = median > NOISE_P99   ! = CI excludes zero
+==============================================================================
+
+[oulad x disability]
+  generator         n     median      CI_lo      CI_hi    flags
+  dp_aim           25    -0.0040    -0.0098    +0.0025         
+  mst              25    -0.0022    -0.0048    +0.0037         
+  dp_ctgan         11    +0.0000    +0.0000    +0.0002         
+  dp_diffusion     25    -0.0004    -0.0027    +0.0048         
+  dp_privbayes     25    +0.0026    -0.0001    +0.0048         
+  pate_gan         25    +0.0001    -0.0013    +0.0010         
+
+[oulad x imd_band]
+  generator         n     median      CI_lo      CI_hi    flags
+  dp_aim         (no cells - possibly SKIP or missing synth)
+  mst            (no cells - possibly SKIP or missing synth)
+  dp_ctgan         25    +0.0000    -0.0015    +0.0018         
+  dp_diffusion     25    -0.0015    -0.0034    +0.0010         
+  dp_privbayes     25    +0.0010    -0.0014    +0.0041         
+  pate_gan         25    -0.0000    -0.0003    +0.0009         
+
+[uci_dropout x Course]
+  generator         n     median      CI_lo      CI_hi    flags
+  dp_aim           25    -0.0014    -0.0042    +0.0074         
+  mst              25    -0.0046    -0.0071    +0.0053         
+  dp_ctgan         25    -0.0036    -0.0073    +0.0008         
+  dp_diffusion     25    +0.0000    +0.0000    +0.0000         
+  dp_privbayes     25    -0.0050    -0.0067    +0.0088         
+  pate_gan         25    -0.0018    -0.0042    +0.0006         
+
+[uci_dropout x Gender]
+  generator         n     median      CI_lo      CI_hi    flags
+  dp_aim           25    -0.0050    -0.0137    +0.0112         
+  mst              25    -0.0010    -0.0123    +0.0138         
+  dp_ctgan         25    +0.0026    -0.0101    +0.0050         
+  dp_diffusion     25    +0.0000    +0.0000    +0.0000         
+  dp_privbayes     25    -0.0027    -0.0169    +0.0117         
+  pate_gan         25    -0.0029    -0.0127    +0.0059         
+
+[uci_dropout x Nacionality]
+  generator         n     median      CI_lo      CI_hi    flags
+  dp_aim           25    +0.0206    -0.0069    +0.0335         
+  mst              25    +0.0196    -0.0082    +0.0328         
+  dp_ctgan         25    +0.0000    +0.0000    +0.0000         
+  dp_diffusion     25    +0.0000    +0.0000    +0.0000         
+  dp_privbayes     25    +0.0189    -0.0060    +0.0337         
+  pate_gan         25    +0.0000    +0.0000    +0.0000         
+
+[uci_heart_disease x age]
+  generator         n     median      CI_lo      CI_hi    flags
+  dp_aim           25    +0.0000    -0.0004    +0.0000         
+  mst              25    +0.0000    -0.0049    +0.0000         
+  dp_ctgan         25    +0.0000    +0.0000    +0.0000         
+  dp_diffusion     25    +0.0000    +0.0000    +0.0062         
+  dp_privbayes     25    -0.0035    -0.0210    +0.0158         
+  pate_gan       (no cells - possibly SKIP or missing synth)
+
+[uci_heart_disease x cp]
+  generator         n     median      CI_lo      CI_hi    flags
+  dp_aim           25    -0.0034    -0.0496    +0.0418         
+  mst              25    -0.0115    -0.0542    +0.0228         
+  dp_ctgan         22    +0.0000    -0.0042    +0.0000         
+  dp_diffusion     25    +0.0199    +0.0094    +0.0495       ! 
+  dp_privbayes     25    -0.0111    -0.0326    +0.0174         
+  pate_gan       (no cells - possibly SKIP or missing synth)
+
+[uci_heart_disease x sex]
+  generator         n     median      CI_lo      CI_hi    flags
+  dp_aim           13    +0.0000    -0.0080    +0.0000         
+  mst              18    +0.0057    -0.0036    +0.0155         
+  dp_ctgan         25    +0.0000    +0.0000    +0.0093         
+  dp_diffusion     25    +0.0000    -0.0095    +0.0000         
+  dp_privbayes     25    +0.0215    -0.0142    +0.0669         
+  pate_gan       (no cells - possibly SKIP or missing synth)
+
+[uci_heart_disease x thal]
+  generator         n     median      CI_lo      CI_hi    flags
+  dp_aim           25    +0.0129    -0.0105    +0.0265         
+  mst              25    -0.0272    -0.0486    +0.0003         
+  dp_ctgan         15    +0.0000    -0.0104    +0.0192         
+  dp_diffusion     25    +0.0144    +0.0046    +0.0601       ! 
+  dp_privbayes     25    +0.0021    -0.0332    +0.0464         
+  pate_gan       (no cells - possibly SKIP or missing synth)
+
+Summary: 2/48 triples have CI excluding zero; 0/48 have median > NOISE_P99
+
+==============================================================================
+STEP 4 - eps-slope per triple + bootstrap median CI over triples
+==============================================================================
+  n triples with slope: 48
+  median slope: point=+0.00078  CI=[-0.00002, +0.00178]  includes_zero=True
+  |mean| slope: +0.00538
+  slopes with |slope| > NOISE_P99: 0/48
+
+==============================================================================
+STEP 5 - 6-dataset AIA table (existing + Track A)
+==============================================================================
+dataset                n_cells pooled_med      CI_lo      CI_hi
+uci_adult                  280    +0.0004    -0.0001    +0.0011
+uci_bank_marketing         280    +0.0000    +0.0000    +0.0000
+acs_pums                   280    +0.0000    +0.0000    +0.0000
+oulad                      236    +0.0000    -0.0003    +0.0005
+uci_dropout                450    +0.0000    +0.0000    +0.0000
+uci_heart_disease          468    +0.0000    +0.0000    +0.0000
+
+==============================================================================
+TRACK A VERDICT
+==============================================================================
+Max (dataset, generator, attr) median on Track A grid: +0.0215
+  at: {'dataset': 'uci_heart_disease', 'generator': 'dp_privbayes', 'sensitive_attr': 'sex', 'median': 0.021484041645331964, 'ci_lo': -0.01423024406895379, 'ci_hi': 0.06691012132822477}
+>>> NULL HOLDS on the 3 new datasets. Combined with the existing 3, the null now covers 6/6 datasets.

@@ -1,0 +1,102 @@
+==============================================================================
+Phase 11 Track B-2 - Annamalai (USENIX 2024) Adv_recon LP attack
+Faithful reimplementation adapted to member-vs-nonmember AIA protocol
+==============================================================================
+
+Reference implementation: github.com/synthetic-society/recon-synth
+(cloned to third_party/recon-synth/; LP + query-matrix code imported
+ verbatim from attacks/attack.py and attacks/simple_kway_queries.py)
+LP solver: Gurobi 13.0.2 restricted trial (n_vars <= 2000);
+           HiGHS via scipy.optimize.linprog fallback for larger instances.
+
+------------------------------------------------------------------------------
+B2-2 VALIDATION GATE (must pass before running on DP grid)
+------------------------------------------------------------------------------
+  V1 identity release on authors' ACS   :  bal_mem=+1.000  bal_non=+0.602  adv=+0.398  PASS=True
+  V2 identity release on uci_heart_disease    sex           :  bal_mem=+1.000  adv=+0.435
+  V2 identity release on uci_dropout          Gender        :  bal_mem=+1.000  adv=+0.406
+  V3 marginals-only release on ACS      :  bal_mem=+0.528  bal_non=+0.480  adv=+0.048  PASS=True
+
+  Interpretation:
+  - V1 confirms the LP can reconstruct member bits when release=training
+    on the paper's own dataset. Failure would mean broken LP wiring.
+  - V2 confirms encode/binarize adapter works on our project datasets.
+  - V3 confirms attack advantage is close to zero when release has NO
+    memorization structure (independent marginals). Failure would mean
+    the attack always reports positive advantage (metric artifact).
+
+------------------------------------------------------------------------------
+STEP 1 - IDENTITY CALIBRATION (Annamalai attacker, 15 focus pairs)
+------------------------------------------------------------------------------
+  Threshold: median identity AIA_advantage > +0.30 => PASS
+  dataset                attr             n_seeds  bal_mem  bal_non   AIA_med  PASS?
+  acs_pums               AGEP                   5   +1.000   +0.490    +0.510   PASS
+  acs_pums               DIS                    5   +1.000   +0.679    +0.321   PASS
+  oulad                  disability             5   +1.000   +0.439    +0.561   PASS
+  oulad                  imd_band               5   +1.000   +0.509    +0.491   PASS
+  uci_adult              marital-status         5   +1.000   +0.824    +0.176   FAIL
+  uci_adult              sex                    5   +1.000   +0.701    +0.299   FAIL
+  uci_bank_marketing     age                    5   +1.000   +0.484    +0.516   PASS
+  uci_bank_marketing     education              5   +1.000   +0.582    +0.418   PASS
+  uci_dropout            Course                 5   +1.000   +0.485    +0.515   PASS
+  uci_dropout            Gender                 5   +1.000   +0.561    +0.439   PASS
+  uci_dropout            Nacionality            5   +1.000   +0.495    +0.505   PASS
+  uci_heart_disease      age                    5   +1.000   +0.500    +0.500   PASS
+  uci_heart_disease      cp                     5   +1.000   +0.670    +0.330   PASS
+  uci_heart_disease      sex                    5   +1.000   +0.611    +0.389   PASS
+  uci_heart_disease      thal                   5   +1.000   +0.685    +0.315   PASS
+
+  identity-passing pairs: 13/15
+
+------------------------------------------------------------------------------
+STEP 2 - DP GRID AIA (per attacker, calibration-passing attrs only)
+------------------------------------------------------------------------------
+  n_cells (real)    = 1716
+  n_cells (shuffle) = 1716
+  pool median REAL    = +0.0000   CI=[+0.0000, +0.0000]
+  pool median SHUFFLE = +0.0000   CI=[+0.0000, +0.0000]
+
+  n_triples          = 72
+  n_ci_excl_0        = 4/72
+  n_median>NOISE_P99 = 0/72   (P99 = +0.0323)
+  max triple median  = +0.0269
+  max excess over shuffle = +0.0395
+
+  Top 10 triples by median AIA_advantage:
+  dataset                gen            attr                    med      CI_lo      CI_hi       shuf     excess
+  acs_pums               dp_privbayes   DIS                 +0.0269    -0.0377    +0.0638    -0.0034    +0.0303
+  acs_pums               dp_aim         DIS                 +0.0203    -0.0603    +0.0957    -0.0160    +0.0362
+  acs_pums               mst            DIS                 +0.0150    -0.0820    +0.0722    -0.0020    +0.0170
+  uci_heart_disease      dp_privbayes   sex                 +0.0126    -0.0365    +0.0679    +0.0167    -0.0041
+  uci_dropout            pate_gan       Gender              +0.0116    -0.0096    +0.0628    +0.0257    -0.0142
+  oulad                  mst            disability          +0.0105    -0.0092    +0.0649    +0.0201    -0.0096
+  uci_dropout            mst            Gender              +0.0104    -0.0290    +0.0326    -0.0291    +0.0395
+  uci_heart_disease      dp_aim         sex                 +0.0093    +0.0006    +0.0110    +0.0019    +0.0074
+  oulad                  dp_aim         disability          +0.0071    -0.0306    +0.0547    +0.0167    -0.0095
+  uci_heart_disease      dp_privbayes   cp                  +0.0063    -0.0102    +0.0144    -0.0053    +0.0116
+
+------------------------------------------------------------------------------
+STEP 3 - eps-slope per triple + bootstrap CI over triples
+------------------------------------------------------------------------------
+  n_triples = 72
+  median slope d(adv)/d(log eps) = +0.00000   CI=[-0.00022, +0.00000]   includes_zero=True
+  |slope|>NOISE_P99: 0/72
+
+------------------------------------------------------------------------------
+PER-ATTACKER VERDICT
+------------------------------------------------------------------------------
+  Attacker            : Annamalai et al. USENIX 2024 Adv_recon (LP)
+  Identity-calibrated : 13/15 attributes
+  DP-pool median      : +0.0000   [pool over all DP cells]
+  Shuffle-pool median : +0.0000   [permuted synth secret bits]
+  Max triple median   : +0.0269   (noise P99 = +0.0323)
+  Max excess-over-shuffle : +0.0395
+  n CIs excluding zero: 4/72
+  NULL HOLDS          : YES   [max triple median <= NOISE_P99 AND CI exclusions <= 10%]
+
+Conclusion: even the faithful Annamalai LP attack does not exceed the
+             cross-cell-noise floor on this DP grid at eps in [0.5, 5.0].
+             The MIA/AIA null previously reported with 1-NN, GBDT, and
+             LR attackers is robust to a stronger, memorization-sensitive
+             LP-based reconstruction adversary.
+
