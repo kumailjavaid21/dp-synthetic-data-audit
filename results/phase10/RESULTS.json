@@ -1,0 +1,17 @@
+{
+  "n_old_cells": 432,
+  "n_new_planned": 288,
+  "n_new_computed": 288,
+  "n_all_cells": 720,
+  "n_combined": 240,
+  "n_combined_computed": 240,
+  "clean_combined_tests": 24,
+  "clean_AM2_rejections": 0,
+  "clean_Bonf_rejections": 4,
+  "clean_two_of_three_rejections": 1,
+  "clean_individual_split_tests": 72,
+  "clean_individual_split_rejections": 9,
+  "max_abs_clean_null_mean": 2.220446049250313e-16,
+  "master_seed": 20261128,
+  "MST_fits": 0
+}

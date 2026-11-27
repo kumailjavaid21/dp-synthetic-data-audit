@@ -1,0 +1,34 @@
+{
+  "wall_seconds_through_review": 2373.3230378627777,
+  "wall_minutes_through_review": 39.55538396437963,
+  "cap_seconds": 14400,
+  "inside_time_cap": true,
+  "all_new_cells_computed": 288,
+  "new_cells_planned": 288,
+  "figure_paths": [
+    "D:\\myproject\\outputs_v3\\phase10\\figures\\fig_detection_floor_v2.pdf",
+    "D:\\myproject\\outputs_v3\\phase10\\figures\\fig_detection_floor_v2.png",
+    "D:\\myproject\\outputs_v3\\phase10\\figures\\fig_detection_floor_v2.eps"
+  ],
+  "figure_source": "D:\\myproject\\outputs_v3\\phase10\\figures\\fig_detection_floor_source_v2.csv",
+  "figure_index": "D:\\myproject\\outputs_v3\\phase10\\figures\\FIGURE_INDEX_v2.json",
+  "PNG_pixels": [
+    6394,
+    3692
+  ],
+  "PNG_dpi": [
+    599.9988,
+    599.9988
+  ],
+  "report": "D:\\myproject\\outputs_v3\\phase10\\PHASE10_REPORT_v2.md",
+  "paste_back": "D:\\myproject\\outputs_v3\\phase10\\PASTE_BACK_v2.txt",
+  "paste_back_lines": 30,
+  "report_broken_links": [],
+  "all_scripts_parse": true,
+  "original_deterministic_validation_passed": true,
+  "second_end_manifest_byte_identical": true,
+  "manifest_input_count": 2424,
+  "inputs_changed": [],
+  "phase9_scale_law_unchanged": true,
+  "scientific_conclusion": "Mixed prospective prediction validation; retrospective memorization fit strong; full results retained"
+}

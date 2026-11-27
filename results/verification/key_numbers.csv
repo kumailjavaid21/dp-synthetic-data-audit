@@ -1,0 +1,13 @@
+claim,expected,observed,status,source,column_or_calculation
+Speedup at 1e6 per side,4587,4587,MATCH,results/phase9/T5_runtime/T5_runtime.csv,round(naive_record_permutation seconds / exact_convolution seconds); ACS binary
+Attribute threshold correlation,0.9997,0.9997,MATCH,results/phase9/T1_exact_null/T1_validation_v3.csv,tau_correlation; family=attribute
+Memorization threshold correlation,0.9998,0.9998,MATCH,results/phase9/T1_exact_null/T1_validation_v3.csv,tau_correlation; family=memorization
+Validated fixed cells,2706,2706,MATCH,results/phase9/T1_exact_null/T1_validation_v3.csv,sum(n_fixed_cells); 986 attribute + 1720 memorization
+independent_seed_mean maximum FPR at .05,0.187,0.187,MATCH,results/phase9/T3_nullsim/T3_rejection_rates.csv,max(rejection_rate); alpha=.05 across all existing cases and designs
+AM2 maximum FPR at .05,0.003,0.003,MATCH,results/phase9/T3_nullsim/T3_rejection_rates.csv,max(rejection_rate); alpha=.05 across all existing cases and designs
+Bonferroni maximum FPR at .05,0.057,0.057,MATCH,results/phase9/T3_nullsim/T3_rejection_rates.csv,max(rejection_rate); alpha=.05 across all existing cases and designs
+memorization/AGEP plotted scale-law slope,-0.499,-0.499,MATCH,results/phase9/figures/fig_scale_law_source_v2.csv,log-log slope of existing centered_tau05 median-curve points; verification only
+attribute/DIS plotted scale-law slope,-0.501,-0.501,MATCH,results/phase9/figures/fig_scale_law_source_v2.csv,log-log slope of existing centered_tau05 median-curve points; verification only
+AM2 clean-release rejections,0/24,0/24,MATCH,results/phase10/P10_combined.csv,sum(AM2_reject) / count; f=0
+AGEP AM2 floor at n=5000,0.075,0.075,MATCH,results/phase10/P10_floors.csv,"AM2_floor; instrument=memorization, target=AGEP"
+AGEP AM2 floor at n=50000,0.02,0.02,MATCH,results/phase10/P10_floors.csv,"AM2_floor; instrument=memorization, target=AGEP"

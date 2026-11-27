@@ -1,0 +1,3 @@
+generator,requested_releases,generated_releases,numerical_failures,interrupted_fits,unattempted_cells,unavailable_cells,attempted_cells,full_cohort_complete
+mst,25,25,0,0,0,0,25,True
+dp_aim,25,7,4,3,11,18,14,False

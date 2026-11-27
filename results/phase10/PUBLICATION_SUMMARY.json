@@ -1,0 +1,24 @@
+{
+  "publication_utc": "2026-11-27T07:11:18.247294+00:00",
+  "wall_seconds_through_report_assembly": 2199.9846827983856,
+  "wall_minutes_through_report_assembly": 36.66641137997309,
+  "time_cap_seconds": 14400,
+  "inside_time_cap": true,
+  "pooled_full_grid": {
+    "n": 42,
+    "r": 0.9587708593506872,
+    "ratio": 0.7664394586008985,
+    "bracket": 0.6190476190476191
+  },
+  "pooled_frozen_phase9": {
+    "n": 38,
+    "r": 0.7218246766662078,
+    "ratio": 0.6493003331016515,
+    "bracket": 0.5526315789473685
+  },
+  "all_new_cells_computed": true,
+  "deterministic_validation_passed": true,
+  "input_integrity_passed": true,
+  "master_seed": 20261128,
+  "MST_fits": 0
+}

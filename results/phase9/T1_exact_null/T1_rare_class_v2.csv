@@ -1,0 +1,16 @@
+cell_id,dataset,target,tau05,rare_variance_share,n_rare_classes,normal_tau05
+memorization/uci_heart_disease/mst/2.0/44/age,uci_heart_disease,age,0.25461816849816854,0.8788926882784767,1.0,0.2481271737875153
+memorization/uci_heart_disease/mst/2.0/33/age,uci_heart_disease,age,0.24434582417582423,0.9190064650211217,1.0,0.2426514949718454
+attribute/uci_heart_disease/dp_ctgan/1.0/55/thal,uci_heart_disease,thal,0.24382716049382708,0.9676951133276267,1.0,0.20397331130379306
+memorization/uci_heart_disease/dp_aim/3.0/33/thal,uci_heart_disease,thal,0.24253153846153852,0.8609629424691546,1.0,0.22021531775248054
+memorization/uci_heart_disease/dp_aim/1.0/33/thal,uci_heart_disease,thal,0.24223560846560854,0.8678363046299052,1.0,0.21934151899489834
+memorization/uci_heart_disease/dp_diffusion/0.5/55/thal,uci_heart_disease,thal,0.2295524691358024,0.9058779089759575,1.0,0.21081804702201087
+memorization/uci_heart_disease/dp_aim/5.0/55/thal,uci_heart_disease,thal,0.22916666666666663,0.8916326919413222,1.0,0.2124954466637485
+memorization/uci_heart_disease/dp_privbayes/0.5/55/thal,uci_heart_disease,thal,0.22530864197530853,0.8590447578603359,1.0,0.21648844664054992
+memorization/uci_heart_disease/dp_privbayes/5.0/11/thal,uci_heart_disease,thal,0.20925088435374162,0.8965051756336202,1.0,0.19422532763641756
+memorization/uci_heart_disease/dp_ctgan/0.5/11/thal,uci_heart_disease,thal,0.2091445679012347,0.892273252196002,1.0,0.20521640316259143
+memorization/uci_heart_disease/dp_privbayes/0.5/22/thal,uci_heart_disease,thal,0.2089506172839506,0.8631757346991841,1.0,0.19793958333847578
+memorization/uci_heart_disease/dp_ctgan/0.5/55/thal,uci_heart_disease,thal,0.20794753086419748,0.9121334607125372,1.0,0.21698403860617366
+memorization/uci_heart_disease/dp_privbayes/1.0/11/thal,uci_heart_disease,thal,0.20622564625850348,0.8957746210952203,1.0,0.1943045123290639
+memorization/uci_heart_disease/dp_diffusion/2.0/44/thal,uci_heart_disease,thal,0.20392283950617296,0.0,0.0,0.19334156035396588
+memorization/uci_heart_disease/dp_diffusion/3.0/44/thal,uci_heart_disease,thal,0.20392283950617296,0.0,0.0,0.19334156035396588

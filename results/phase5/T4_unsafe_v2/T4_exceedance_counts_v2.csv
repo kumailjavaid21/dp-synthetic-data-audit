@@ -1,0 +1,5 @@
+cohort,instrument,n,n_evaluated,n_quarantined,exceed05,expected005_evaluated,binomial_p_illustrative
+control,mem,27,27,0,0,1.35,1.0
+control,attr,27,18,9,0,0.9,1.0
+unsafe,mem,36,36,0,21,1.8,1.2756255517656426e-18
+unsafe,attr,36,27,9,17,1.35,3.9692458339578307e-16

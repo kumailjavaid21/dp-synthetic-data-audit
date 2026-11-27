@@ -1,0 +1,4 @@
+dataset,mem_smallest_M1_f,attr_smallest_M1_f,any_instrument_smallest_M1_f
+acs_pums,0.25,0.5,0.25
+uci_adult,not observed,0.1,0.1
+uci_heart_disease,0.1,not observed,0.1

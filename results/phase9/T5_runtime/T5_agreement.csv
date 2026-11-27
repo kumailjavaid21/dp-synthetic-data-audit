@@ -1,0 +1,17 @@
+profile,n_per_side,method,p_inside_exact_interval_plus_4MCSE,MC_mean_within_4SE,p_abs_difference_from_upper,MCSE
+acs_binary,1000,hypergeometric_MC,True,True,0.0016687885241968292,0.004146363631159757
+acs_binary,1000,naive_record_permutation,True,True,0.0006309814988009199,0.004161769306682478
+acs_binary,10000,hypergeometric_MC,True,True,0.0005265774664274803,0.004204321890474733
+acs_binary,10000,naive_record_permutation,True,True,7.336253957190841e-05,0.004200454149321207
+acs_binary,100000,hypergeometric_MC,True,True,0.004171092491099426,0.004252276266717835
+acs_binary,100000,naive_record_permutation,True,True,0.002971212479100621,0.004259674735561526
+acs_binary,1000000,hypergeometric_MC,True,True,0.0066097372418031375,0.003348533313676703
+acs_binary,1000000,naive_record_permutation,True,True,0.001810217193808028,0.0032945329110573665
+dropout_rare,1000,hypergeometric_MC,True,True,0.002125897642584307,0.0038182289192497773
+dropout_rare,1000,naive_record_permutation,True,True,0.00047384238341308116,0.0037960963879147295
+dropout_rare,10000,hypergeometric_MC,True,True,0.00010720954181786535,0.00022353971794559756
+dropout_rare,10000,naive_record_permutation,True,True,7.219540817948733e-06,0.00019995000274937636
+dropout_rare,100000,hypergeometric_MC,True,True,0.0,1e-08
+dropout_rare,100000,naive_record_permutation,True,True,0.0,1e-08
+dropout_rare,1000000,hypergeometric_MC,True,True,0.0,1e-08
+dropout_rare,1000000,naive_record_permutation,True,True,0.0,1e-08

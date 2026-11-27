@@ -1,0 +1,9 @@
+path,line,code
+D:\myproject\scripts\v3_revision\from_phase4_session\phase2c_C.py,75,"def splits(ds,seed):"
+D:\myproject\scripts\v3_revision\from_phase4_session\phase2c_C.py,78,"tr,te=_cache[ds]; n=min(CAP,len(tr),len(te))"
+D:\myproject\scripts\v3_revision\from_phase4_session\phase2c_C.py,79,"return (tr.sample(n=n,random_state=seed).reset_index(drop=True),"
+D:\myproject\scripts\analysis_10e.py,88,"def load_splits(ds: str, seed: int, n_match: int | None = None"
+D:\myproject\scripts\analysis_10e.py,100,"tr_sub = train.sample(n=min(n_target, len(train)), random_state=seed).reset_index(drop=True)"
+D:\myproject\scripts\v3_revision\phase7_c.py,34,def fresh_split(s):
+D:\myproject\scripts\v3_revision\phase7_c.py,36,"tr,te=train_test_split(pool,test_size=.2,random_state=int(s),stratify=pool[ds.label_col]); tr_ids=tr.index.to_numpy(); te_ids=te.index.to_numpy(); tr=tr.reset_index(drop=True); te=te.reset_index(drop=True)"
+D:\myproject\scripts\v3_revision\phase7_c.py,37,"C['_cache']['uci_dropout']=(tr,te); m,n=C['splits']('uci_dropout',int(s)); mi=tr.sample(n=len(m),random_state=int(s)).index.to_numpy(); ni=te.sample(n=len(n),random_state=int(s)).index.to_numpy()"

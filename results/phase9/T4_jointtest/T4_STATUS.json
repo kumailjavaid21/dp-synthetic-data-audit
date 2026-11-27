@@ -1,0 +1,9 @@
+{
+  "gate_pass": false,
+  "n_gate_rows": 192,
+  "n_failed_rows": 7,
+  "n_group_rows": 42,
+  "B": 4999,
+  "master_seed": 20261127,
+  "eligibility_replayed": true
+}

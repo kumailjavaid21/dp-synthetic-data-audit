@@ -1,0 +1,7 @@
+family,old_global05_exceeds,rare_dominated_gt_half,n_configurations
+attribute,False,False,42
+attribute,False,True,3
+attribute,True,False,2
+attribute,True,True,2
+memorization,False,False,70
+memorization,False,True,7

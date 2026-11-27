@@ -1,0 +1,4 @@
+dataset,smallest_M1_f_AM2,smallest_any_injection_f_AM2,old_phase6_smallest_M1_f
+acs_pums,0.25,0.25,0.1
+uci_adult,0.25,0.25,0.1
+uci_heart_disease,0.5,0.5,0.1

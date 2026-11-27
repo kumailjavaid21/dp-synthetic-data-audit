@@ -1,0 +1,7 @@
+fit_kind,instrument,target,n_rows,n_valid_uncensored_pairs,correlation,median_predicted_over_observed,grid_bracket_match_fraction,n_observed_censored,n_censor_forecasts_agree,n_nonpositive_slopes,metric_note
+full_grid_retrospective,attribute,DIS,24,1,,0.23739293163673794,0.0,19,18,17,"Only complete, positive-slope, uncensored pairs enter correlation/ratio; all rows and censoring retained in prediction table"
+full_grid_retrospective,memorization,AGEP,24,23,0.9465161314943151,0.7674310899778977,0.6521739130434783,1,1,0,"Only complete, positive-slope, uncensored pairs enter correlation/ratio; all rows and censoring retained in prediction table"
+full_grid_retrospective,memorization,DIS,24,18,0.9806813574100643,0.7590321387832788,0.6111111111111112,5,5,2,"Only complete, positive-slope, uncensored pairs enter correlation/ratio; all rows and censoring retained in prediction table"
+phase9_only_frozen_forecast,attribute,DIS,24,2,1.0,0.14420542837540667,0.5,19,11,12,"Only complete, positive-slope, uncensored pairs enter correlation/ratio; all rows and censoring retained in prediction table"
+phase9_only_frozen_forecast,memorization,AGEP,24,22,0.6897886110992247,0.6394049069101183,0.5,1,1,1,"Only complete, positive-slope, uncensored pairs enter correlation/ratio; all rows and censoring retained in prediction table"
+phase9_only_frozen_forecast,memorization,DIS,24,14,0.8366451886018607,0.8505625201230975,0.6428571428571429,5,4,7,"Only complete, positive-slope, uncensored pairs enter correlation/ratio; all rows and censoring retained in prediction table"

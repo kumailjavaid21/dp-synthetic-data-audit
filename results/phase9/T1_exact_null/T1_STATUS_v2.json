@@ -1,0 +1,9 @@
+{
+  "status": "COMPLETE WITH EXPLICIT EXCLUSIONS",
+  "n_attribute": 986,
+  "n_memorization": 1799,
+  "n_fixed": 2706,
+  "n_dynamic_excluded": 79,
+  "elapsed_seconds": 46.77146800002083,
+  "master_seed": 20261127
+}

@@ -1,0 +1,6 @@
+seed,n_train_pool,n_test_pool,n_eval_members,n_eval_nonmembers,record_membership_changes_vs_original,partition_redrawn
+226933,3539,885,885,885,1398,True
+384747,3539,885,885,885,1388,True
+463524,3539,885,885,885,1424,True
+638683,3539,885,885,885,1420,True
+652987,3539,885,885,885,1410,True

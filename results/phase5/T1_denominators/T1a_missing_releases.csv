@@ -1,0 +1,5 @@
+dataset,generator,target_cells,n_releases
+acs_pums,dp_privbayes,10,10
+uci_adult,dp_privbayes,20,10
+uci_bank_marketing,dp_privbayes,10,10
+uci_heart_disease,pate_gan,75,25

@@ -1,0 +1,4 @@
+dataset,smallest_tested_M1_fraction_any_instrument
+acs_pums,0.1
+uci_adult,0.1
+uci_heart_disease,0.1

@@ -1,0 +1,6 @@
+T_obs,p_hat,MC_SE,B,n_cells,variant,instrument,generator,target,interpretation
+0.026040143188267622,0.01629918504074796,0.0008953636581790501,20000,17,merge_lt5,attribute,mst,Nacionality,descriptive sensitivity only; primary result unchanged
+0.02545858677839263,0.006349682515874206,0.0005616655609801,20000,17,common_ge5,attribute,mst,Nacionality,descriptive sensitivity only; primary result unchanged
+0.021188270766696424,0.0004999750012499375,0.00015807039986159057,20000,17,semantic_primary,attribute,mst,Nacionality,descriptive sensitivity only; primary result unchanged
+0.026040143188267622,0.01629918504074796,0.0008953636581790501,20000,17,semantic_merge_lt5,attribute,mst,Nacionality,descriptive sensitivity only; primary result unchanged
+0.02545858677839263,0.006349682515874206,0.0005616655609801,20000,17,semantic_common_ge5,attribute,mst,Nacionality,descriptive sensitivity only; primary result unchanged

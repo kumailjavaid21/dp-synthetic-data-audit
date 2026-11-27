@@ -1,0 +1,4 @@
+instrument,target,n_planned_cells,n_computed_cells,max_evaluated_n,n_quarantined_or_capped
+attribute,DIS,144,144,113646,0
+memorization,AGEP,144,144,113646,0
+memorization,DIS,144,144,113646,0

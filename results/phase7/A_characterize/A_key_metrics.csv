@@ -1,0 +1,3 @@
+instrument,planned_cells,evaluated_cells,quarantined_cells,raw_mean_advantage,null_mean,excess_over_MC_null_mean,semantic_recoded_mean_advantage,total_false_coded_matches_across_evaluation_cells,min_n_synth_classes,max_n_synth_classes,n_synthetic_labels_dropped_by_primary_public_filter
+attribute,25,17,8,0.021188270766696393,0.011248620641500742,0.00993965012519565,0.021188270766696393,0,2,21,0
+memorization,25,25,0,0.02273407696384863,0.011384358949531508,0.01134971801431712,0.018949805679577346,2,2,10,0

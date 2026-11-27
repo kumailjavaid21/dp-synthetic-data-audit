@@ -1,0 +1,7 @@
+instrument,target,fit,same_grid_floor_including_censoring,n_evaluable_sizes
+attribute,DIS,fitted,8,8
+attribute,DIS,frozen,8,8
+memorization,AGEP,fitted,7,8
+memorization,AGEP,frozen,3,8
+memorization,DIS,fitted,6,8
+memorization,DIS,frozen,3,8

@@ -1,0 +1,6 @@
+seed,n_train,n_test,n_eval_members,n_eval_nonmembers,membership_changes_from_original,valid_disjoint_partition,fresh_membership
+652987,3539,885,885,885,1410,True,True
+463524,3539,885,885,885,1424,True,True
+226933,3539,885,885,885,1398,True,True
+638683,3539,885,885,885,1420,True,True
+384747,3539,885,885,885,1388,True,True

@@ -1,0 +1,10 @@
+instrument,target,seed,b_min,b_max,b_mean,b_CV,all_slopes_positive,median_linear_R_squared,interpretation
+attribute,DIS,101,-0.018727589265463748,0.0313661293318901,0.008157816578644473,1.9327922023207518,False,0.046012404117371446,"Descriptive variation across nested n, not an independence-based slope test"
+attribute,DIS,202,-0.11564286377150088,0.003617832779309199,-0.04683470492188184,1.0827851837177032,False,0.06406538349431067,"Descriptive variation across nested n, not an independence-based slope test"
+attribute,DIS,303,-0.07698803058693818,-0.011742475113088171,-0.03812960911213263,0.7050668658151574,False,0.3686462278919814,"Descriptive variation across nested n, not an independence-based slope test"
+memorization,AGEP,101,0.31181452087191974,0.4405984894516351,0.36846502344388155,0.12393825159989216,True,0.906551070737627,"Descriptive variation across nested n, not an independence-based slope test"
+memorization,AGEP,202,0.32638600978159055,0.7014345944369221,0.40779026860855855,0.31909059592117395,True,0.9613031641449944,"Descriptive variation across nested n, not an independence-based slope test"
+memorization,AGEP,303,0.35925555065129733,0.6195814694434064,0.4805391144048139,0.22704120691137292,True,0.9224090912329361,"Descriptive variation across nested n, not an independence-based slope test"
+memorization,DIS,101,0.04821767985093849,0.37150540952573685,0.21395169468471056,0.5133531400024605,True,0.8232651165644196,"Descriptive variation across nested n, not an independence-based slope test"
+memorization,DIS,202,0.00655673849959718,0.45462235879768914,0.33202952005567027,0.4226073759226483,True,0.8856355861130261,"Descriptive variation across nested n, not an independence-based slope test"
+memorization,DIS,303,-0.02962511887773537,0.3147902830231545,0.16753635916844611,0.7977514526791015,False,0.7733105885520789,"Descriptive variation across nested n, not an independence-based slope test"

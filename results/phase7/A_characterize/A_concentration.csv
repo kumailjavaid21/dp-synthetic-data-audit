@@ -1,0 +1,3 @@
+instrument,n_cells,n_epsilon_values,n_positive_epsilon_means,largest_epsilon_raw_contribution,largest_epsilon_contribution_share,n_seed_clusters,n_positive_seed_means,largest_seed_raw_contribution,largest_seed_contribution_share,largest_seed_n_cells,min_leave_one_seed_out_mean,min_leave_one_epsilon_out_mean
+attribute,17,5,5,5.0,0.453094329465957,5,4,22,0.4212286510544725,2,0.013898252593925823,0.016416312694082346
+memorization,25,5,5,2.0,0.43435586442187435,5,3,44,0.4573674400532151,5,0.015420312976150513,0.016074246640478417

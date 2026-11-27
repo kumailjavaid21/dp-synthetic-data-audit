@@ -1,0 +1,20 @@
+task,primary_seed,stream,actual_seed,rule
+T2,101,pool_split,101,prescribed seed
+T2,101,training_member_subsample,101,preserved pandas sample convention
+T2,101,MST_fit,101,prescribed seed; both Python/numpy global and fit seed
+T2,101,nested_evaluation_order,3125974557,"SHA256(20261127|T2_eval|seed), uint32 little endian"
+T2,101,spike_base,101,preserved phase2d_frac.py construction seed
+T2,101,spike_member,110,preserved phase2d_frac.py seed+9 construction
+T2,202,pool_split,202,prescribed seed
+T2,202,training_member_subsample,202,preserved pandas sample convention
+T2,202,MST_fit,202,prescribed seed; both Python/numpy global and fit seed
+T2,202,nested_evaluation_order,2932877357,"SHA256(20261127|T2_eval|seed), uint32 little endian"
+T2,202,spike_base,202,preserved phase2d_frac.py construction seed
+T2,202,spike_member,211,preserved phase2d_frac.py seed+9 construction
+T2,303,pool_split,303,prescribed seed
+T2,303,training_member_subsample,303,preserved pandas sample convention
+T2,303,MST_fit,303,prescribed seed; both Python/numpy global and fit seed
+T2,303,nested_evaluation_order,1396475867,"SHA256(20261127|T2_eval|seed), uint32 little endian"
+T2,303,spike_base,303,preserved phase2d_frac.py construction seed
+T2,303,spike_member,312,preserved phase2d_frac.py seed+9 construction
+T2_data,42,golden_reproduction,42,fixed historical subsample/split seed; validation only

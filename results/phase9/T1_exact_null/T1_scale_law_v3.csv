@@ -1,0 +1,17 @@
+group,n_cells,n_distinct_n,slope,ci95_low,ci95_high,r_squared,status,ci95_naive_cell_low,ci95_naive_cell_high,cluster_standard_error,n_dataset_clusters,ci95_method
+overall,2616,3,-0.5958959590993919,-0.699522752283271,-0.49226916591561354,0.5233221547556327,DESCRIPTIVE: cross-cell association confounds size with class/prediction profiles; cluster CI allows arbitrary within-dataset cell dependence,-0.6177079245017832,-0.5740839936970005,0.04031258283523086,6.0,"Exploratory dataset-cluster CR1 sandwich with t(G-1); six clusters, not a finite-sample coverage guarantee"
+acs_pums/AGEP,140,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+acs_pums/DIS,267,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+oulad/disability,186,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+oulad/imd_band,194,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+uci_adult/marital-status,274,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+uci_adult/sex,273,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+uci_bank_marketing/age,139,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+uci_bank_marketing/education,280,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+uci_dropout/Course,201,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+uci_dropout/Gender,194,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+uci_dropout/Nacionality,24,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+uci_heart_disease/age,106,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+uci_heart_disease/cp,131,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+uci_heart_disease/sex,90,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,
+uci_heart_disease/thal,117,1,,,,,NOT ESTIMABLE: evaluation size is constant within dataset/target,,,,,

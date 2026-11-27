@@ -1,0 +1,8 @@
+claim,old,AM2,check
+acs_pums: some instrument rejects at f=.25,True,True,CONFIRMED
+uci_adult: some instrument rejects at f=.25,True,True,CONFIRMED
+uci_heart_disease: some instrument rejects at f=.25,True,False,CHANGED
+acs_pums: smallest tested M1 fraction,0.1,0.25,CHANGED
+uci_adult: smallest tested M1 fraction,0.1,0.25,CHANGED
+uci_heart_disease: smallest tested M1 fraction,0.1,0.5,CHANGED
+control rejections / evaluable controls,1/15,0/15,CHANGED

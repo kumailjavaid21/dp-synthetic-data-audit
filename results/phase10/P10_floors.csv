@@ -1,0 +1,25 @@
+instrument,target,n,n_evaluable_positive_f,AM2_floor,AM2_floor_text,AM2_floor_certified_on_tested_grid,Bonf_floor,Bonf_floor_text,Bonf_floor_certified_on_tested_grid,two_of_three_floor,two_of_three_floor_text,two_of_three_floor_certified_on_tested_grid
+attribute,DIS,1000,9,,NONE ≤ 0.10,True,0.02,0.02,True,,NONE ≤ 0.10,True
+attribute,DIS,2500,9,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True
+attribute,DIS,5000,9,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True
+attribute,DIS,10000,9,,NONE ≤ 0.10,True,0.001,0.001,True,,NONE ≤ 0.10,True
+attribute,DIS,25000,9,,NONE ≤ 0.10,True,0.001,0.001,True,,NONE ≤ 0.10,True
+attribute,DIS,50000,9,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True
+attribute,DIS,100000,9,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True
+attribute,DIS,113646,9,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True
+memorization,AGEP,1000,9,,NONE ≤ 0.10,True,0.1,0.1,True,0.075,0.075,True
+memorization,AGEP,2500,9,0.1,0.1,True,0.05,0.05,True,0.05,0.05,True
+memorization,AGEP,5000,9,0.075,0.075,True,0.02,0.02,True,0.05,0.05,True
+memorization,AGEP,10000,9,0.05,0.05,True,0.03,0.03,True,0.03,0.03,True
+memorization,AGEP,25000,9,0.03,0.03,True,0.02,0.02,True,0.03,0.03,True
+memorization,AGEP,50000,9,0.02,0.02,True,0.02,0.02,True,0.02,0.02,True
+memorization,AGEP,100000,9,0.02,0.02,True,0.01,0.01,True,0.02,0.02,True
+memorization,AGEP,113646,9,0.02,0.02,True,0.01,0.01,True,0.01,0.01,True
+memorization,DIS,1000,9,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True
+memorization,DIS,2500,9,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True,,NONE ≤ 0.10,True
+memorization,DIS,5000,9,0.1,0.1,True,0.05,0.05,True,0.0025,0.0025,True
+memorization,DIS,10000,9,0.1,0.1,True,0.01,0.01,True,0.075,0.075,True
+memorization,DIS,25000,9,0.05,0.05,True,0.05,0.05,True,0.05,0.05,True
+memorization,DIS,50000,9,0.05,0.05,True,0.001,0.001,True,0.05,0.05,True
+memorization,DIS,100000,9,0.03,0.03,True,0.01,0.01,True,0.01,0.01,True
+memorization,DIS,113646,9,0.03,0.03,True,0.02,0.02,True,0.01,0.01,True

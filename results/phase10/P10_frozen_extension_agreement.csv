@@ -1,0 +1,4 @@
+instrument,target,n_uncensored_extension_floor_pairs,correlation,median_predicted_over_observed,grid_bracket_match_fraction,scope
+attribute,DIS,1,,0.2884108567508133,0.0,Frozen original-grid coefficients; observed floor above original .02 maximum; censoring excluded
+memorization,AGEP,11,0.4410267223734282,0.6370250914284467,0.18181818181818182,Frozen original-grid coefficients; observed floor above original .02 maximum; censoring excluded
+memorization,DIS,6,0.5830369072110686,1.03322681294776,0.3333333333333333,Frozen original-grid coefficients; observed floor above original .02 maximum; censoring excluded

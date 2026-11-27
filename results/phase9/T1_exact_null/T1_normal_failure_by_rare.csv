@@ -1,0 +1,5 @@
+family,has_N_lt_10,n_cells,n_normal_abs_error_gt_005,median_normal_abs_error
+attribute,False,640,12,2.3686397517949306e-05
+attribute,True,346,12,4.517555525098034e-06
+memorization,False,1220,31,2.1063097355299154e-05
+memorization,True,500,69,4.362377185279957e-05

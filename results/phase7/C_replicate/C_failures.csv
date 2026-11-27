@@ -1,0 +1,19 @@
+generator,epsilon,seed,status,reason,failure_kind,attempted,log_path
+dp_aim,1.0,652987,NOT COMPUTED,Generator numerical failure: non-finite marginal estimates led to probabilities contain NaN,numerical_failure,True,D:\myproject\outputs_v3\phase7\C_replicate\logs\dp_aim_eps1.0_seed652987.log
+dp_aim,1.0,226933,NOT COMPUTED,Generator numerical failure: non-finite marginal estimates led to probabilities contain NaN,numerical_failure,True,D:\myproject\outputs_v3\phase7\C_replicate\logs\dp_aim_eps1.0_seed226933.log
+dp_aim,1.0,384747,NOT COMPUTED,Generator numerical failure: non-finite marginal estimates led to probabilities contain NaN,numerical_failure,True,D:\myproject\outputs_v3\phase7\C_replicate\logs\dp_aim_eps1.0_seed384747.log
+dp_aim,2.0,652987,NOT COMPUTED,Generator numerical failure: non-finite marginal estimates led to probabilities contain NaN,numerical_failure,True,D:\myproject\outputs_v3\phase7\C_replicate\logs\dp_aim_eps2.0_seed652987.log
+dp_aim,2.0,463524,NOT COMPUTED,Current fit interrupted when the AIM stage was stopped after repeated numerical generator failures,interrupted,True,D:\myproject\outputs_v3\phase7\C_replicate\logs\dp_aim_eps2.0_seed463524.log
+dp_aim,2.0,226933,NOT COMPUTED,Current fit interrupted when the AIM stage was stopped after repeated numerical generator failures,interrupted,True,D:\myproject\outputs_v3\phase7\C_replicate\logs\dp_aim_eps2.0_seed226933.log
+dp_aim,2.0,638683,NOT COMPUTED,Current fit interrupted when the AIM stage was stopped after repeated numerical generator failures,interrupted,True,D:\myproject\outputs_v3\phase7\C_replicate\logs\dp_aim_eps2.0_seed638683.log
+dp_aim,2.0,384747,NOT COMPUTED,Not attempted after unchanged AIM was unable to complete the fixed replication cohort,not_attempted,False,
+dp_aim,3.0,652987,NOT COMPUTED,Not attempted after unchanged AIM was unable to complete the fixed replication cohort,not_attempted,False,
+dp_aim,3.0,463524,NOT COMPUTED,Not attempted after unchanged AIM was unable to complete the fixed replication cohort,not_attempted,False,
+dp_aim,3.0,226933,NOT COMPUTED,Not attempted after unchanged AIM was unable to complete the fixed replication cohort,not_attempted,False,
+dp_aim,3.0,638683,NOT COMPUTED,Not attempted after unchanged AIM was unable to complete the fixed replication cohort,not_attempted,False,
+dp_aim,3.0,384747,NOT COMPUTED,Not attempted after unchanged AIM was unable to complete the fixed replication cohort,not_attempted,False,
+dp_aim,5.0,652987,NOT COMPUTED,Not attempted after unchanged AIM was unable to complete the fixed replication cohort,not_attempted,False,
+dp_aim,5.0,463524,NOT COMPUTED,Not attempted after unchanged AIM was unable to complete the fixed replication cohort,not_attempted,False,
+dp_aim,5.0,226933,NOT COMPUTED,Not attempted after unchanged AIM was unable to complete the fixed replication cohort,not_attempted,False,
+dp_aim,5.0,638683,NOT COMPUTED,Not attempted after unchanged AIM was unable to complete the fixed replication cohort,not_attempted,False,
+dp_aim,5.0,384747,NOT COMPUTED,Not attempted after unchanged AIM was unable to complete the fixed replication cohort,not_attempted,False,

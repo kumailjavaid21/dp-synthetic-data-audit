@@ -1,0 +1,4 @@
+dataset,fraction,some_instrument_rejects_AM2,all_validity_assertions_pass,mem_AM2,attr_AM2
+acs_pums,0.25,True,True,0.0175982401759824,0.18478152184781518
+uci_adult,0.25,True,True,0.6436023064360231,0.032996700329967
+uci_heart_disease,0.25,False,True,0.12065460120654603,

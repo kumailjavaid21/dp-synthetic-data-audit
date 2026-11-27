@@ -1,0 +1,6 @@
+seed,n_members,n_nonmembers,n_member_classes,n_nonmember_classes,n_real_union_classes,majority_member_share,majority_nonmember_share,n_member_records_in_classes_lt5_members,n_nonmember_records_in_classes_lt5_members,majority_member_category,majority_nonmember_category
+11,885,885,13,11,16,0.976271186440678,0.9706214689265537,14,17,1,1
+22,885,885,7,11,12,0.9807909604519774,0.9706214689265537,8,17,1,1
+33,885,885,12,11,15,0.9796610169491525,0.9706214689265537,12,17,1,1
+44,885,885,9,11,14,0.9785310734463277,0.9706214689265537,14,23,1,1
+55,885,885,8,11,14,0.9672316384180791,0.9706214689265537,5,10,1,1

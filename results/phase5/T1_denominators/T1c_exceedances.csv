@@ -1,0 +1,5 @@
+cohort,instrument,n_releases,n_groups,n_exceed,expected_005,one_sided_binomial_p
+control,mem,27,9,1,1.35,0.7496559102575447
+control,attr,27,9,0,1.35,1.0
+unsafe,mem,27,9,1,1.35,0.7496559102575447
+unsafe,attr,27,9,2,1.35,0.3939037827287925

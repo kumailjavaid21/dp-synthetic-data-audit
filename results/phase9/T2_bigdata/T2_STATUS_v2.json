@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "n_rows": 432,
+  "n_computed": 432,
+  "n_combined_computed": 144,
+  "clean_AM2_rejections": 0,
+  "clean_Bonf_rejections": 4,
+  "n_clean_combined_tests": 24,
+  "max_n": 113646,
+  "wall_seconds_including_data": 3284.5283596515656,
+  "master_seed": 20261127
+}
