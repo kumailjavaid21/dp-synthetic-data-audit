@@ -1,6 +1,8 @@
-# manuscript sources and MATLAB figure code (never in this repo)
+# manuscript sources excluded; MATLAB figure code excluded EXCEPT the one
+# self-contained, published figure script referenced by the README
 *.tex
 *.m
+!figures/redraw_figures.m
 
 # raw and intermediate data / generator outputs
 outputs_v2/grid/
@@ -19,3 +21,27 @@ __pycache__/
 
 # per-run logs
 *.log
+
+# BDMA public artifact: generated outputs, records, environments and credentials
+figures/out/
+outputs_v3/
+outputs_v2*/
+data_large/
+data/processed/
+data/downloads/
+third_party/
+.venv*/
+venv*/
+.pytest_cache/
+**/.env
+**/.env.*
+**/.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+*.npz
+*.npy
+*.pdf
+*.bib
+*.cls

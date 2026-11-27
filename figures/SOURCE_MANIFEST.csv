@@ -1,0 +1,7 @@
+file,archive,member,sha256
+figures/make_figures.py,C:\Users\Kumail\Downloads\DP-TabAudit_BDMA_Overleaf.zip,DP-TabAudit_BDMA/figure_source/make_figures.py,66cbcfdbafc1f69b40f934254a4b8fb1ad4d1e4063a0a3f41e0b760acea7a09e
+figures/data/fpr.csv,C:\Users\Kumail\Downloads\DP-TabAudit_BDMA_Overleaf.zip,DP-TabAudit_BDMA/figure_source/data/fpr.csv,0466575aa3fdbdfbe9e7758f6cc6a5ef0c54db4519c03e726634eca3813a6ad4
+figures/data/runtime_figure.csv,C:\Users\Kumail\Downloads\DP-TabAudit_BDMA_Overleaf.zip,DP-TabAudit_BDMA/figure_source/data/runtime_figure.csv,0cfca2749b493aaca65a5e3e5f68bdddaf95e398a5e5f7ad999642d16311474e
+figures/data/scale.csv,C:\Users\Kumail\Downloads\DP-TabAudit_BDMA_Overleaf.zip,DP-TabAudit_BDMA/figure_source/data/scale.csv,40716ec658a8f2b86f918b7e75caccebc86c69145cdff5def66acbe639690001
+figures/data/shift.csv,C:\Users\Kumail\Downloads\DP-TabAudit_BDMA_Overleaf.zip,DP-TabAudit_BDMA/figure_source/data/shift.csv,d556d1b19f3feb72283218a66a25c097c7b376a9e2f1f3d5c0cbaa05f330337b
+figures/data/floor.csv,C:\Users\Kumail\Downloads\DP-TabAudit_BDMA_Overleaf.zip,DP-TabAudit_BDMA/figure_source/data/floor.csv,a24513611285e8123a0d1440f2d1b4fe981d34ad2480d15b3df650f03dfd7ce5

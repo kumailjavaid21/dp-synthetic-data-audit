@@ -1,0 +1,10 @@
+# Preserve immutable scientific CSV bytes and the supplied figure script.
+results/**/*.csv -text
+results/**/*.json -text
+figures/data/*.csv -text
+figures/make_figures.py -text
+figures/SOURCE_MANIFEST.csv -text
+scripts/SOURCE_MANIFEST.csv -text
+scripts/EXCLUDED_NONRUNNABLE.csv -text
+data/ledger_summary.csv -text
+data/ledger_cells.csv -text
