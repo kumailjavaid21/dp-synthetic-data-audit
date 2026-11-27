@@ -6,5 +6,8 @@ figures/make_figures.py -text
 figures/SOURCE_MANIFEST.csv -text
 scripts/SOURCE_MANIFEST.csv -text
 scripts/EXCLUDED_NONRUNNABLE.csv -text
+scripts/phase[0-9]*/*.py -text
+scripts/support/** -text
+scripts/v3_revision/** -text
 data/ledger_summary.csv -text
 data/ledger_cells.csv -text
